@@ -1,0 +1,11 @@
+@charset "utf-8";
+ul li a {
+  min-height: 0px;
+  font-size: 24px;
+}
+body p {
+  font-size: 24px;
+}
+body h1 {
+  font-size: 40px;
+}
